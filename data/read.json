@@ -1,0 +1,338 @@
+{
+ "generated_at_utc": "2026-12-19 17:42:35",
+ "symbols": {
+  "BTCUSDT": {
+   "last_closed_bar": "2026-12-19 17:30 UTC / 2026-12-19 23:00 IST",
+   "price": 46745.2,
+   "verdict": "NO TRADE",
+   "reasons": [
+    "1-hour trend: UP",
+    "Price is below today's VWAP",
+    "Trend and VWAP disagree"
+   ],
+   "trend_1h": 1,
+   "vwap": 46904.327661590214,
+   "atr15m_pct": 0.3513494830550868,
+   "hi20": 47440,
+   "lo20": 46666.1,
+   "session_high": 47458.5,
+   "session_low": 45687.1,
+   "watching": {
+    "dir": -1,
+    "level": 46915,
+    "barsLeft": 12
+   },
+   "change_4h_pct": -1.100593668941774,
+   "change_24h_pct": 3.126089277756461,
+   "liq100_pct": 0.5424954792043413,
+   "atr_vs_liq100": 0.6476542137648751,
+   "long_accounts_pct": 72.15,
+   "taker_buy_share_1h": 0.47458031030701914,
+   "taker_buy_share_6h": 0.487122029414211,
+   "ticker": {
+    "ts": 1797702155459,
+    "last": 46754.1,
+    "mark": 46754.1,
+    "index": 46769.788695652176,
+    "bid": 46754.1,
+    "ask": 46754.2,
+    "spread_bps": 0.021,
+    "funding_rate": 0.000051,
+    "open_interest": 36570.70320000049,
+    "quote_volume_24h": 2200992837.06657,
+    "change_24h": 0.02409
+   },
+   "setup_history": null,
+   "last_events": [
+    {
+     "time": "2026-12-19 20:15 IST",
+     "name": "Breakout up",
+     "dir": 1,
+     "level": 47349.8,
+     "stop": 47276.12679679419,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 20:30 IST",
+     "name": "Dark cloud cover",
+     "dir": -1,
+     "level": null,
+     "stop": 47397.4,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 20:30 IST",
+     "name": "Failed breakout (bull trap)",
+     "dir": -1,
+     "level": 47349.8,
+     "stop": 47376.4,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 20:45 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 21:15 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 22:00 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 22:15 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 23:00 IST",
+     "name": "Breakdown",
+     "dir": -1,
+     "level": 46915,
+     "stop": 46988.509471528574,
+     "trend": 1
+    }
+   ],
+   "vs_btc_24h_pct": 0,
+   "vs_btc_4h_pct": 0
+  },
+  "ETHUSDT": {
+   "last_closed_bar": "2026-12-19 17:30 UTC / 2026-12-19 23:00 IST",
+   "price": 1537.87,
+   "verdict": "NO TRADE",
+   "reasons": [
+    "1-hour trend: UP",
+    "Price is below today's VWAP",
+    "Trend and VWAP disagree"
+   ],
+   "trend_1h": 1,
+   "vwap": 1557.9830407135041,
+   "atr15m_pct": 0.48405371397445535,
+   "hi20": 1567.61,
+   "lo20": 1532.22,
+   "session_high": 1589.38,
+   "session_low": 1513.66,
+   "watching": {
+    "dir": -1,
+    "level": 1550.39,
+    "barsLeft": 12
+   },
+   "change_4h_pct": -1.4198535916206234,
+   "change_24h_pct": 3.4508970314213183,
+   "liq100_pct": 0.5424954792043413,
+   "atr_vs_liq100": 0.8922723460929105,
+   "long_accounts_pct": 74.91,
+   "taker_buy_share_1h": 0.4903114332237037,
+   "taker_buy_share_6h": 0.47938472641619795,
+   "ticker": {
+    "ts": 1797702155459,
+    "last": 1542.27,
+    "mark": 1542.29,
+    "index": 1542.816956521739,
+    "bid": 1542.35,
+    "ask": 1542.36,
+    "spread_bps": 0.065,
+    "funding_rate": 0.000096,
+    "open_interest": 714692.1600000015,
+    "quote_volume_24h": 1192809268.9753,
+    "change_24h": 0.03025
+   },
+   "setup_history": null,
+   "last_events": [
+    {
+     "time": "2026-12-19 15:30 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 17:45 IST",
+     "name": "Doji",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 18:45 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 19:30 IST",
+     "name": "Bullish engulfing",
+     "dir": 1,
+     "level": null,
+     "stop": 1555.76,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 19:45 IST",
+     "name": "Doji",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 20:00 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 21:30 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 23:00 IST",
+     "name": "Breakdown",
+     "dir": -1,
+     "level": 1550.39,
+     "stop": 1553.3587552275148,
+     "trend": 1
+    }
+   ],
+   "vs_btc_24h_pct": 0.3248077536648575,
+   "vs_btc_4h_pct": -0.3192599226788495
+  },
+  "XRPUSDT": {
+   "last_closed_bar": "2026-12-19 17:30 UTC / 2026-12-19 23:00 IST",
+   "price": 0.7855,
+   "verdict": "NO TRADE",
+   "reasons": [
+    "1-hour trend: UP",
+    "Price is below today's VWAP",
+    "Trend and VWAP disagree"
+   ],
+   "trend_1h": 1,
+   "vwap": 0.7921499484022543,
+   "atr15m_pct": 0.42055838650349997,
+   "hi20": 0.8001,
+   "lo20": 0.7834,
+   "session_high": 0.8025,
+   "session_low": 0.7697,
+   "watching": {
+    "dir": -1,
+    "level": 0.7923,
+    "barsLeft": 12
+   },
+   "change_4h_pct": -1.3190954773869445,
+   "change_24h_pct": 3.111052769755829,
+   "liq100_pct": 0.5424954792043413,
+   "atr_vs_liq100": 0.7752292924547831,
+   "long_accounts_pct": 82.96,
+   "taker_buy_share_1h": 0.33808673696725516,
+   "taker_buy_share_6h": 0.433090193534693,
+   "ticker": {
+    "ts": 1797702155459,
+    "last": 0.7872,
+    "mark": 0.7872,
+    "index": 0.7874008695652174,
+    "bid": 0.7871,
+    "ask": 0.7872,
+    "spread_bps": 1.27,
+    "funding_rate": 0.0001,
+    "open_interest": 151169720,
+    "quote_volume_24h": 76168026.9894,
+    "change_24h": 0.02794
+   },
+   "setup_history": null,
+   "last_events": [
+    {
+     "time": "2026-12-19 14:15 IST",
+     "name": "Bearish engulfing",
+     "dir": -1,
+     "level": null,
+     "stop": 0.8025,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 14:15 IST",
+     "name": "Failed breakout (bull trap)",
+     "dir": -1,
+     "level": 0.8005,
+     "stop": 0.8025,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 16:15 IST",
+     "name": "Piercing pattern",
+     "dir": 1,
+     "level": null,
+     "stop": 0.7936,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 19:30 IST",
+     "name": "Bullish harami",
+     "dir": 1,
+     "level": null,
+     "stop": 0.7923,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 20:30 IST",
+     "name": "Doji",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 20:45 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 21:15 IST",
+     "name": "Bearish engulfing",
+     "dir": -1,
+     "level": null,
+     "stop": 0.8,
+     "trend": 1
+    },
+    {
+     "time": "2026-12-19 23:00 IST",
+     "name": "Breakdown",
+     "dir": -1,
+     "level": 0.7923,
+     "stop": 0.7936249540678381,
+     "trend": 1
+    }
+   ],
+   "vs_btc_24h_pct": -0.015036508000632054,
+   "vs_btc_4h_pct": -0.21850180844517064
+  }
+ }
+}

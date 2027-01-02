@@ -1,0 +1,326 @@
+{
+ "generated_at_utc": "2027-01-02 16:39:41",
+ "symbols": {
+  "BTCUSDT": {
+   "last_closed_bar": "2027-01-02 16:30 UTC / 2027-01-02 22:00 IST",
+   "price": 46846.8,
+   "verdict": "WAIT",
+   "reasons": [
+    "1-hour trend: DOWN",
+    "Price is below today's VWAP",
+    "No fresh trigger in the last 2 bars"
+   ],
+   "trend_1h": -1,
+   "vwap": 46849.90892876627,
+   "atr15m_pct": 0.5778295366299461,
+   "hi20": 47221.2,
+   "lo20": 46078.9,
+   "session_high": 47389.4,
+   "session_low": 46078.9,
+   "watching": null,
+   "change_4h_pct": -0.44901940367332305,
+   "change_24h_pct": -4.69789100437178,
+   "liq100_pct": 0.6921456515197155,
+   "atr_vs_liq100": 0.834838065313608,
+   "long_accounts_pct": 74.08,
+   "taker_buy_share_1h": 0.5570398952943737,
+   "taker_buy_share_6h": 0.48988761053027696,
+   "ticker": {
+    "ts": 1798907981770,
+    "last": 46714.6,
+    "mark": 46714.6,
+    "index": 46740.492391304346,
+    "bid": 46714.5,
+    "ask": 46714.6,
+    "spread_bps": 0.021,
+    "funding_rate": -0.000043,
+    "open_interest": 36668.08020000027,
+    "quote_volume_24h": 2481052711.12403,
+    "change_24h": -0.04758
+   },
+   "setup_history": null,
+   "last_events": [
+    {
+     "time": "2027-01-02 19:00 IST",
+     "name": "Bullish engulfing",
+     "dir": 1,
+     "level": null,
+     "stop": 46927.3,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 19:45 IST",
+     "name": "Breakdown",
+     "dir": -1,
+     "level": 46802.9,
+     "stop": 46878.28038658402,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 20:00 IST",
+     "name": "Piercing pattern",
+     "dir": 1,
+     "level": null,
+     "stop": 46470.7,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 20:15 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 20:15 IST",
+     "name": "Retest held (short)",
+     "dir": -1,
+     "level": 46802.9,
+     "stop": 46907.9760773168,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 21:00 IST",
+     "name": "Breakdown",
+     "dir": -1,
+     "level": 46470.7,
+     "stop": 46560.01290668683,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 21:15 IST",
+     "name": "Retest held (short)",
+     "dir": -1,
+     "level": 46470.7,
+     "stop": 46560.01290668683,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 21:30 IST",
+     "name": "Bullish engulfing",
+     "dir": 1,
+     "level": null,
+     "stop": 46078.9,
+     "trend": -1
+    }
+   ],
+   "vs_btc_24h_pct": 0,
+   "vs_btc_4h_pct": 0
+  },
+  "ETHUSDT": {
+   "last_closed_bar": "2027-01-02 16:30 UTC / 2027-01-02 22:00 IST",
+   "price": 1492.65,
+   "verdict": "WAIT",
+   "reasons": [
+    "1-hour trend: DOWN",
+    "Price is below today's VWAP",
+    "No fresh trigger in the last 2 bars"
+   ],
+   "trend_1h": -1,
+   "vwap": 1515.3161107033134,
+   "atr15m_pct": 0.7780640456128943,
+   "hi20": 1537.7,
+   "lo20": 1469.59,
+   "session_high": 1552.54,
+   "session_low": 1469.59,
+   "watching": null,
+   "change_4h_pct": -2.5806198970101613,
+   "change_24h_pct": -7.760900731659081,
+   "liq100_pct": 0.5424954792043413,
+   "atr_vs_liq100": 1.4342313907464317,
+   "long_accounts_pct": 79.16,
+   "taker_buy_share_1h": 0.5008456888343555,
+   "taker_buy_share_6h": 0.478014698669191,
+   "ticker": {
+    "ts": 1798907981770,
+    "last": 1491.47,
+    "mark": 1491.47,
+    "index": 1492.415652173913,
+    "bid": 1491.47,
+    "ask": 1491.48,
+    "spread_bps": 0.067,
+    "funding_rate": -0.000013,
+    "open_interest": 692100.7900000016,
+    "quote_volume_24h": 1236138996.1481,
+    "change_24h": -0.07521
+   },
+   "setup_history": null,
+   "last_events": [
+    {
+     "time": "2027-01-02 17:00 IST",
+     "name": "Breakout up",
+     "dir": 1,
+     "level": 1530.73,
+     "stop": 1527.8859005192444,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 17:30 IST",
+     "name": "Retest held (long)",
+     "dir": 1,
+     "level": 1530.73,
+     "stop": 1527.7911801038488,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 18:30 IST",
+     "name": "Spinning top",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 19:45 IST",
+     "name": "Breakdown",
+     "dir": -1,
+     "level": 1519.01,
+     "stop": 1521.901962958237,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 20:00 IST",
+     "name": "Bullish harami",
+     "dir": 1,
+     "level": null,
+     "stop": 1489.29,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 21:15 IST",
+     "name": "Breakdown",
+     "dir": -1,
+     "level": 1482.63,
+     "stop": 1487.2452516137098,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 21:30 IST",
+     "name": "Bullish engulfing",
+     "dir": 1,
+     "level": null,
+     "stop": 1469.59,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 21:30 IST",
+     "name": "Failed breakdown (bear trap)",
+     "dir": 1,
+     "level": 1482.63,
+     "stop": 1473.69,
+     "trend": -1
+    }
+   ],
+   "vs_btc_24h_pct": -3.0630097272873016,
+   "vs_btc_4h_pct": -2.131600493336838
+  },
+  "XRPUSDT": {
+   "last_closed_bar": "2027-01-02 16:30 UTC / 2027-01-02 22:00 IST",
+   "price": 0.7122,
+   "verdict": "WAIT",
+   "reasons": [
+    "1-hour trend: DOWN",
+    "Price is below today's VWAP",
+    "No fresh trigger in the last 2 bars"
+   ],
+   "trend_1h": -1,
+   "vwap": 0.7175902403478919,
+   "atr15m_pct": 0.5441523511966811,
+   "hi20": 0.7235,
+   "lo20": 0.7042,
+   "session_high": 0.7296,
+   "session_low": 0.7042,
+   "watching": null,
+   "change_4h_pct": -1.343676409474992,
+   "change_24h_pct": -5.141182738412353,
+   "liq100_pct": 0.5424954792043413,
+   "atr_vs_liq100": 1.0030541673725466,
+   "long_accounts_pct": null,
+   "taker_buy_share_1h": null,
+   "taker_buy_share_6h": null,
+   "ticker": {
+    "ts": 1798907981770,
+    "last": 0.7091,
+    "mark": 0.7091,
+    "index": 0.7095960869565217,
+    "bid": 0.709,
+    "ask": 0.7091,
+    "spread_bps": 1.41,
+    "funding_rate": -0.000051,
+    "open_interest": 149012715,
+    "quote_volume_24h": 75363376.0949,
+    "change_24h": -0.05378
+   },
+   "setup_history": null,
+   "last_events": [
+    {
+     "time": "2027-01-02 19:30 IST",
+     "name": "Bearish engulfing",
+     "dir": -1,
+     "level": null,
+     "stop": 0.7235,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 19:30 IST",
+     "name": "Failed breakout (bull trap)",
+     "dir": -1,
+     "level": 0.7229,
+     "stop": 0.7235,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 20:00 IST",
+     "name": "Bullish harami",
+     "dir": 1,
+     "level": null,
+     "stop": 0.7118,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 20:15 IST",
+     "name": "Doji",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 20:45 IST",
+     "name": "Doji",
+     "dir": 0,
+     "level": null,
+     "stop": null,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 21:00 IST",
+     "name": "Breakdown",
+     "dir": -1,
+     "level": 0.7118,
+     "stop": 0.7131185542935012,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 21:30 IST",
+     "name": "Bullish engulfing",
+     "dir": 1,
+     "level": null,
+     "stop": 0.7042,
+     "trend": -1
+    },
+    {
+     "time": "2027-01-02 21:30 IST",
+     "name": "Failed breakdown (bear trap)",
+     "dir": 1,
+     "level": 0.7118,
+     "stop": 0.7053,
+     "trend": -1
+    }
+   ],
+   "vs_btc_24h_pct": -0.44329173404057354,
+   "vs_btc_4h_pct": -0.894657005801669
+  }
+ }
+}
